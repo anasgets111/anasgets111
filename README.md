@@ -3,7 +3,6 @@
 
 Full-stack dev by day (Laravel, TypeScript). Wayland desktop shells by night.
 
-⋆｡˚ ✧ ˚｡⋆
 
 ## Projects
 
