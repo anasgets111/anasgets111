@@ -1,4 +1,5 @@
 > Senior at deleting code, junior at writing commit messages.\
+> I untangle messy architectures, split monoliths into clean modules, and push it all as "minor cleanup".\
 > Every side project starts as a weekend. This is year two.
 
 Full-stack dev by day (Laravel, TypeScript). Wayland desktop shells by night.
