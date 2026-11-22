@@ -2,28 +2,18 @@
 > I untangle messy architectures, split monoliths into clean modules, and push it all as "minor cleanup".\
 > Every side project starts as a weekend. This is year two.
 
-Full-stack dev by day (Laravel, TypeScript). Wayland desktop shells by night.
+Full-stack dev by day (Laravel, Filament, TypeScript). Wayland desktop shells by night.
 
+## Mantle
 
-## Projects
+A Rust engine for Wayland desktop shells declared in Lua—bars, launchers, lock screens, and overlays with live reload on save, `mantle check`, LuaLS types, and a scriptable CLI.
 
-| name | what it is |
-| :---: | :---: |
-| [**mantle**](https://github.com/anasgets111/mantle) | Rust engine for Wayland desktop shells declared in Lua |
-| [**dotfiles**](https://github.com/anasgets111/dotfiles) | My Lua shell on Mantle, plus Arch dotfiles for Hyprland and niri |
+[Repo](https://github.com/anasgets111/mantle) · [Docs](https://anasgets111.github.io/mantle/) · [Cookbook](https://anasgets111.github.io/mantle/cookbook/)
 
-## Stack
+https://github.com/user-attachments/assets/d5a618ae-29a8-4483-b479-1eedd5ec9755
 
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-333?style=flat-square&logo=archlinux&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-333?style=flat-square&logo=lua&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-333?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-333?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-333?style=flat-square&logo=nextdotjs&logoColor=white)
-![ERPNext](https://img.shields.io/badge/ERPNext-333?style=flat-square&logo=erpnext&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-333?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-333?style=flat-square&logo=laravel&logoColor=white)
-![Filament](https://img.shields.io/badge/Filament-333?style=flat-square&logo=filament&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-333?style=flat-square&logo=rust&logoColor=white)
+- [**dotfiles**](https://github.com/anasgets111/dotfiles) — my daily-driven Lua shell on Mantle, plus Arch configs for Hyprland and Niri
+- **Ecosystem:** [mantle-glass](https://github.com/anasgets111/mantle-glass) · [mantle-material](https://github.com/anasgets111/mantle-material) · [mantle-wallpaper](https://github.com/anasgets111/mantle-wallpaper) · [mantle-penguin](https://github.com/anasgets111/mantle-penguin) · [clickup-now](https://github.com/anasgets111/clickup-now)
 
 ## Contact
 
